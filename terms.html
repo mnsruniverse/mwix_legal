@@ -3,133 +3,276 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mwix Music · Terms of Use</title>
+<title>Mwix Music — Terms of Use</title>
 <meta name="description" content="Mwix Music Terms of Use — MNSR">
 <meta name="theme-color" content="#07070b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1262 1262'%3E%3Crect width='1262' height='1262' rx='280' fill='%23fff'/%3E%3Cg fill='%23ae1c40' transform='translate(0 286)'%3E%3Crect x='28' y='280' width='130' height='130' rx='65'/%3E%3Crect x='194' y='199' width='116' height='292' rx='58'/%3E%3Crect x='344' y='114' width='148' height='461' rx='74'/%3E%3Crect x='537' y='0' width='190' height='690' rx='95'/%3E%3Crect x='770' y='114' width='148' height='461' rx='74'/%3E%3Crect x='952' y='199' width='116' height='292' rx='58'/%3E%3Crect x='1104' y='280' width='130' height='130' rx='65'/%3E%3C/g%3E%3C/svg%3E">
+<meta property="og:title" content="Mwix Music — Terms of Use">
+<meta property="og:description" content="Mwix Music Terms of Use — MNSR">
+<meta property="og:image" content="img/mwix-icon.png">
+<link rel="icon" type="image/png" href="img/mwix-icon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <style>
-:root{--bg:#07070b;--card:rgba(255,255,255,.035);--line:rgba(255,255,255,.08);--txt:#e9e7ef;--mut:#9c98aa;--acc:#f05478;--acc2:#b44cff}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Inter","Helvetica Neue",Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-.aurora{position:fixed;inset:-20%;z-index:-1;pointer-events:none;filter:blur(60px);opacity:.55}
-.aurora i{position:absolute;border-radius:50%;width:46vmax;height:46vmax;animation:float 22s ease-in-out infinite}
-.aurora i:nth-child(1){background:radial-gradient(circle,rgba(240,84,120,.45),transparent 65%);left:5%;top:0}
-.aurora i:nth-child(2){background:radial-gradient(circle,rgba(124,92,255,.38),transparent 65%);right:0;top:25%;animation-delay:-7s}
-.aurora i:nth-child(3){background:radial-gradient(circle,rgba(0,194,168,.22),transparent 65%);left:30%;bottom:-10%;animation-delay:-14s}
-@keyframes float{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(4vw,3vh) scale(1.08)}66%{transform:translate(-3vw,-2vh) scale(.95)}}
-.wrap{max-width:820px;margin:0 auto;padding:0 20px}
-header{padding:72px 0 28px;text-align:center}
-.logo{width:150px;height:auto;display:block;margin:0 auto 22px;filter:drop-shadow(0 0 22px rgba(240,84,120,.45))}
-.b{transform-box:fill-box;transform-origin:center;animation:eq 1.6s ease-in-out infinite}
-.b0,.b6{animation-delay:-.2s}.b1,.b5{animation-delay:-.45s}.b2,.b4{animation-delay:-.7s}.b3{animation-delay:-.95s}
-@keyframes eq{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.72)}}
-.brand{font-size:15px;letter-spacing:.42em;color:var(--mut);margin-bottom:6px}
-h1{font-size:clamp(34px,6vw,52px);font-weight:700;letter-spacing:-.02em;line-height:1.15;background:linear-gradient(90deg,#fff 0%,#ffd0dc 45%,#d9c6ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.upd{color:var(--mut);font-size:14px;margin-top:10px}
-.langs{position:relative;display:inline-flex;gap:4px;margin:26px auto 0;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);backdrop-filter:blur(10px)}
-.langs button{position:relative;z-index:1;border:0;background:none;color:var(--mut);font:600 13px/1 inherit;letter-spacing:.08em;padding:10px 18px;border-radius:999px;cursor:pointer;transition:color .3s}
-.langs button.on{color:#fff}
-.pill{position:absolute;z-index:0;top:5px;bottom:5px;border-radius:999px;background:linear-gradient(90deg,var(--acc),var(--acc2));box-shadow:0 4px 20px rgba(240,84,120,.4);transition:left .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1)}
-.doc{display:none}.doc.on{display:block}
-html.nojs .doc{display:block}
-.intro{font-size:18px;color:#d6d3de;text-align:center;max-width:640px;margin:34px auto 30px}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto 36px}
-.chip{padding:8px 16px;border-radius:999px;border:1px solid rgba(240,84,120,.35);background:rgba(240,84,120,.08);font-size:14px;color:#ffd5df}
-.chip::before{content:"✓";margin-right:8px;color:var(--acc)}
-.sec{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 28px 24px 84px;margin-bottom:16px;backdrop-filter:blur(8px);overflow:hidden}
-.sec::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.05) 50%,transparent 70%);transform:translateX(-100%);transition:transform 1.2s ease}
-.sec.in::after{transform:translateX(100%)}
-.num{position:absolute;left:24px;top:24px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:16px;color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 6px 18px rgba(240,84,120,.3)}
-.sec h2{font-size:20px;font-weight:650;margin-bottom:8px;color:#fff}
-.sec p{color:#c9c6d3;font-size:16px}
-.sec p+p{margin-top:10px}
-a{color:#ff8fab;text-decoration:none;border-bottom:1px solid rgba(255,143,171,.35);transition:color .2s,border-color .2s}
-a:hover{color:#fff;border-color:#fff}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
-html.nojs .reveal{opacity:1;transform:none}
-footer{text-align:center;padding:50px 0 60px;color:var(--mut);font-size:14px}
-.mnsr{letter-spacing:.9em;margin-right:-.9em;font-weight:600;color:#d8d4e2;font-size:15px;margin-bottom:14px}
-.links{margin:12px 0}
-.links a{margin:0 10px}
-.line{width:80px;height:1px;margin:0 auto 22px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent)}
-@media (max-width:560px){.sec{padding:22px 20px 20px 20px}.num{position:static;margin-bottom:12px}.langs button{padding:9px 14px}header{padding-top:52px}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+:root{--bg:#07070b;--bg2:#0e0d14;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);
+--txt:#f3f0f6;--mut:rgba(243,240,246,.64);--acc:#e8436a;--acc2:#ae1c40;--acc3:#ff8aa5;--vio:#7b4dff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Inter",Helvetica,Arial,sans-serif;
+line-height:1.6;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+::selection{background:var(--acc);color:#fff}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+
+/* fon */
+.sky{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;will-change:transform}
+.b1{width:620px;height:620px;left:-160px;top:-160px;background:radial-gradient(circle,#ae1c40,transparent 65%);animation:drift1 22s ease-in-out infinite}
+.b2{width:560px;height:560px;right:-180px;top:12%;background:radial-gradient(circle,#5b2bd6,transparent 65%);opacity:.38;animation:drift2 26s ease-in-out infinite}
+.b3{width:700px;height:700px;left:30%;bottom:-360px;background:radial-gradient(circle,#e8436a,transparent 62%);opacity:.32;animation:drift3 30s ease-in-out infinite}
+@keyframes drift1{50%{transform:translate(140px,90px) scale(1.12)}}
+@keyframes drift2{50%{transform:translate(-120px,140px) scale(.9)}}
+@keyframes drift3{50%{transform:translate(-160px,-80px) scale(1.1)}}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.06;mix-blend-mode:overlay;
+background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+
+/* üst menü */
+.nav{position:fixed;top:14px;left:0;right:0;z-index:50}
+.nav .in{display:flex;align-items:center;gap:18px;padding:10px 12px 10px 14px;border-radius:20px;
+background:rgba(14,13,20,.62);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);
+transition:background .3s}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}
+.brand img{width:34px;height:34px;border-radius:10px}
+.brand small{display:block;font-weight:600;font-size:11px;letter-spacing:3px;color:var(--mut)}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{padding:8px 13px;border-radius:12px;font-size:14.5px;color:var(--mut);transition:.2s}
+.links a:hover,.links a.on{color:var(--txt);background:rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:16px;font-weight:700;font-size:15px;
+transition:transform .2s,box-shadow .3s,background .3s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn.p{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;box-shadow:0 10px 30px rgba(232,67,106,.35)}
+.btn.p:hover{box-shadow:0 14px 40px rgba(232,67,106,.55);transform:translateY(-2px)}
+.btn.g{background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.btn.g:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:18px;height:18px}
+.nav .btn{padding:10px 16px;font-size:14px}
+.burger{display:none;margin-left:auto;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--txt)}
+@media(max-width:860px){.links,.nav .btn{display:none}.burger{display:grid;place-items:center}
+.nav.open .links{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;padding:10px;border-radius:18px;
+background:rgba(14,13,20,.96);border:1px solid var(--line)}
+.nav.open .links a{padding:13px 14px}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:120px 0 60px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;
+letter-spacing:2px;text-transform:uppercase;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#f6d6df}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 14px var(--acc);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-size:clamp(46px,7vw,92px);line-height:.98;letter-spacing:-2.5px;font-weight:850;margin:22px 0 22px}
+.grad{background:linear-gradient(100deg,#ff9bb3,#e8436a 40%,#b13cff 75%,#ff9bb3);background-size:200% auto;
+-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:26px;color:var(--mut);font-size:14px}
+.meta b{color:var(--txt)}
+.stage{position:relative;height:620px;width:100%}
+.ph{position:absolute;width:250px;filter:drop-shadow(0 40px 50px rgba(0,0,0,.6));will-change:transform}
+.ph.c{left:50%;top:40px;width:270px;transform:translateX(-50%);z-index:3;animation:float 7s ease-in-out infinite}
+.ph.l{left:2%;top:120px;z-index:2;animation:floatL 8s ease-in-out infinite}
+.ph.r{right:2%;top:120px;z-index:2;animation:floatR 8.5s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-50%,-16px)}}
+@keyframes floatL{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(-7deg) translateY(-12px)}}
+@keyframes floatR{0%,100%{transform:rotate(9deg)}50%{transform:rotate(7deg) translateY(-12px)}}
+.halo{position:absolute;left:50%;top:48%;width:min(520px,100vw);height:min(520px,100vw);transform:translate(-50%,-50%);border-radius:50%;
+background:radial-gradient(circle,rgba(232,67,106,.38),transparent 62%);filter:blur(20px);animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:translate(-50%,-50%) scale(1.12);opacity:.75}}
+#wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:220px;z-index:-1;opacity:.9}
+@media(max-width:960px){.hero .wrap{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.cta,.meta{justify-content:center}
+.stage{height:520px;max-width:520px;margin:0 auto}.ph{width:200px}.ph.c{width:220px}}
+@media(max-width:520px){.stage{height:430px}.ph{width:150px}.ph.c{width:180px}.ph.l{left:-4%}.ph.r{right:-4%}}
+
+/* kayan şerit */
+.marquee{border-block:1px solid var(--line);background:rgba(255,255,255,.02);overflow:hidden;padding:18px 0}
+.track{display:flex;gap:46px;width:max-content;animation:slide 38s linear infinite;font-weight:700;font-size:18px;color:rgba(243,240,246,.8)}
+.track span{display:inline-flex;align-items:center;gap:46px}
+.track span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* bölümler */
+section{padding:110px 0;position:relative}
+.kick{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--acc3);font-weight:700}
+h2{font-size:clamp(34px,4.6vw,58px);line-height:1.04;letter-spacing:-1.5px;font-weight:820;margin:14px 0 16px}
+.sub{color:var(--mut);font-size:18px;max-width:620px}
+.head{margin-bottom:54px}
+.center{text-align:center}.center .sub{margin-inline:auto}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.card{position:relative;padding:28px;border-radius:26px;background:var(--card);border:1px solid var(--line);overflow:hidden;
+transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s}
+.card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;opacity:0;transition:opacity .3s;
+background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(232,67,106,.55),transparent 45%);
+-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;
+background:radial-gradient(500px circle at var(--mx,50%) var(--my,50%),rgba(232,67,106,.10),transparent 40%)}
+.card:hover{transform:translateY(-6px);background:rgba(255,255,255,.06)}
+.card:hover::before,.card:hover::after{opacity:1}
+.ico{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;margin-bottom:20px;
+background:linear-gradient(140deg,rgba(232,67,106,.22),rgba(123,77,255,.14));border:1px solid rgba(255,255,255,.1)}
+.ico svg{width:26px;height:26px;stroke:#ffb3c4;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;margin-bottom:8px;letter-spacing:-.2px}
+.card p{color:var(--mut);font-size:15.5px}
+
+/* ekran galerisi */
+.shots{display:flex;gap:26px;justify-content:center;align-items:flex-end;flex-wrap:wrap}
+.shot{width:230px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.shot:nth-child(odd){transform:translateY(26px)}
+.shot:hover{transform:translateY(-8px) scale(1.03)}
+.shot img{filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.shot p{text-align:center;margin-top:14px;color:var(--mut);font-size:14.5px;font-weight:600}
+@media(max-width:600px){.shot{width:42%}.shot:nth-child(odd){transform:none}}
+
+/* gizlilik bandı */
+.band{border-radius:34px;padding:64px 48px;position:relative;overflow:hidden;
+background:linear-gradient(135deg,rgba(174,28,64,.30),rgba(91,43,214,.20));border:1px solid rgba(255,255,255,.12)}
+.band::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
+background:radial-gradient(circle,rgba(255,255,255,.12),transparent 65%)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.stat{padding:22px;border-radius:22px;background:rgba(7,7,11,.35);border:1px solid var(--line)}
+.stat b{display:block;font-size:44px;line-height:1;font-weight:850;letter-spacing:-1px}
+.stat span{color:var(--mut);font-size:14.5px}
+@media(max-width:800px){.band{padding:44px 24px}.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* resmi kaynak */
+.official{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:start;padding:44px;border-radius:30px;
+background:var(--card);border:1px solid rgba(232,67,106,.35);box-shadow:0 0 0 6px rgba(232,67,106,.05),0 30px 80px rgba(0,0,0,.3)}
+.shield{width:92px;height:92px;border-radius:28px;display:grid;place-items:center;
+background:linear-gradient(140deg,var(--acc),var(--acc2));box-shadow:0 16px 40px rgba(232,67,106,.45);animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
+.shield svg{width:46px;height:46px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.official h2{font-size:clamp(28px,3.4vw,42px)}
+.checks{list-style:none;margin:20px 0 26px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;color:var(--mut)}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:7px;
+background:rgba(232,67,106,.18) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff8aa5' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 12.5l4 4 8-9'/></svg>") center/14px no-repeat}
+.idbox{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.idbox code{font-family:ui-monospace,Consolas,monospace;font-size:13.5px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+@media(max-width:700px){.official{grid-template-columns:1fr;padding:30px 22px}}
+
+/* sosyal */
+.socials{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.soc{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:18px;font-weight:700;
+background:var(--card);border:1px solid var(--line);transition:.25s}
+.soc:hover{transform:translateY(-3px);border-color:rgba(232,67,106,.6);box-shadow:0 12px 30px rgba(232,67,106,.2)}
+.soc em{font-style:normal;color:var(--mut);font-weight:600}
+.handle{font-size:clamp(30px,5vw,64px);font-weight:850;letter-spacing:-1.5px;margin-top:8px}
+
+/* alt bilgi */
+footer{border-top:1px solid var(--line);padding:46px 0 60px;margin-top:40px;color:var(--mut);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}
+footer a:hover{color:var(--txt)}
+.mnsr{letter-spacing:9px;font-weight:700;color:var(--txt)}
+
+/* belge sayfaları */
+.dochero{padding:150px 0 40px;position:relative}
+.dochero h1{font-size:clamp(40px,6vw,74px);margin:18px 0 12px}
+.upd{color:var(--mut)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.toc a{font-size:13.5px;padding:8px 13px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--mut);transition:.2s}
+.toc a:hover{color:var(--txt);border-color:rgba(232,67,106,.5)}
+.doc{display:grid;gap:16px;padding-bottom:40px}
+.intro{font-size:19px;color:rgba(243,240,246,.86);max-width:780px;margin-bottom:12px}
+.sec{position:relative;padding:30px 30px 30px 96px;border-radius:24px;background:var(--card);border:1px solid var(--line);scroll-margin-top:110px;
+transition:border-color .3s,background .3s}
+.sec:hover{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.055)}
+.sec .n{position:absolute;left:28px;top:28px;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:800;
+background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 8px 22px rgba(232,67,106,.35)}
+.sec h2{font-size:22px;letter-spacing:-.3px;margin:6px 0 10px;line-height:1.25}
+.sec p{color:var(--mut);font-size:16.5px}
+.sec p+p{margin-top:8px}
+.sec a{color:var(--acc3);text-decoration:underline;text-underline-offset:3px}
+.sec.hl{border-color:rgba(232,67,106,.45);background:linear-gradient(135deg,rgba(232,67,106,.10),rgba(255,255,255,.03))}
+@media(max-width:600px){.sec{padding:84px 22px 24px}.sec .n{left:22px;top:22px}}
+
+/* görünme animasyonu */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+.top-btn{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:16px;border:1px solid var(--line);
+background:rgba(14,13,20,.75);backdrop-filter:blur(12px);color:var(--txt);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:40}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.nojs .rv{opacity:1;transform:none}
 </style>
 </head>
 <body>
-<div class="aurora"><i></i><i></i><i></i></div>
-<div class="wrap">
-<header>
-<svg class="logo" viewBox="0 0 1262 690" aria-hidden="true">
-<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a9a"/><stop offset=".5" stop-color="#f05478"/><stop offset="1" stop-color="#b44cff"/></linearGradient></defs>
-<rect class="b b0" x="28.0" y="280.0" width="130" height="130" rx="65.0" fill="url(#lg)"/><rect class="b b1" x="194.0" y="199.0" width="116" height="292" rx="58.0" fill="url(#lg)"/><rect class="b b2" x="344.0" y="114.5" width="148" height="461" rx="74.0" fill="url(#lg)"/><rect class="b b3" x="537.0" y="0.0" width="190" height="690" rx="95.0" fill="url(#lg)"/><rect class="b b4" x="770.5" y="114.5" width="148" height="461" rx="74.0" fill="url(#lg)"/><rect class="b b5" x="952.5" y="199.0" width="116" height="292" rx="58.0" fill="url(#lg)"/><rect class="b b6" x="1104.0" y="280.0" width="130" height="130" rx="65.0" fill="url(#lg)"/></svg>
-<div class="brand">MWIX MUSIC</div>
-<h1>Terms of Use</h1>
-<div class="upd">Last updated: November 2026</div>
-<div class="langs" role="tablist"><span class="pill"></span><button data-l="en" class=on>EN</button><button data-l="tr">TR</button><button data-l="az">AZ</button><button data-l="ru">RU</button></div>
-</header>
+<div class="sky" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav"><div class="wrap in">
+<a class="brand" href="index.html" aria-label="Mwix Music home"><img src="img/mwix-icon.png" alt="" width="34" height="34"><span>Mwix Music<small>MNSR</small></span></a>
+<nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#official">Official app</a><a href="privacy.html">Privacy</a><a href="terms.html" class="on">Terms</a></nav>
+<a class="btn p" href="https://play.google.com/store/apps/details?id=com.mnsrmwix.mwix" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Google Play</a>
+<button class="burger" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
 <main>
-<div class="doc on" data-l="en" data-t="Terms of Use" data-u="Last updated: November 2026"><p class="intro reveal">By installing or using Mwix Music ("Mwix") you agree to these terms. If you do not agree, please do not use the app.</p><section class="sec reveal"><div class="num">1</div><h2>Ownership</h2><p>Mwix and everything that makes it up — the name "Mwix", the logo and app icon, the visual design, the interface, animations, texts and the source code — are the exclusive property of MNSR. All rights are reserved.</p></section>
-<section class="sec reveal"><div class="num">2</div><h2>License</h2><p>MNSR gives you a free, personal, non-commercial and non-transferable license to use Mwix on your own devices. This license does not give you ownership of the app or of any part of it.</p></section>
-<section class="sec reveal"><div class="num">3</div><h2>What is not allowed</h2><p>You may not copy, clone or imitate Mwix, its design or its interface; use the Mwix name, logo or icon (or anything confusingly similar) without written permission from MNSR; reverse engineer, decompile, modify or redistribute the app; sell, rent or publish copies of it; or use it for anything unlawful.</p></section>
-<section class="sec reveal"><div class="num">4</div><h2>Your content</h2><p>Mwix only plays audio files that are already on your device. You are responsible for having the right to use, share or change the content you add (music, lyrics, photos, covers). MNSR does not own your content and does not upload it.</p></section>
-<section class="sec reveal"><div class="num">5</div><h2>No warranty</h2><p>Mwix is provided "as is". We do not guarantee that it will be error-free or work with every device or audio format. To the extent permitted by law, MNSR is not liable for data loss or other damage arising from the use of the app.</p></section>
-<section class="sec reveal"><div class="num">6</div><h2>Changes</h2><p>We may update Mwix and these terms. If you keep using the app after a change, you accept the updated terms.</p></section>
-<section class="sec reveal"><div class="num">7</div><h2>Contact</h2><p>MNSR<br><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></p></section>
-<div class="otherlink" style="display:none"><a href="privacy.html#en">Privacy Policy</a></div></div><div class="doc" data-l="tr" data-t="Kullanım Şartları" data-u="Son güncelleme: Kasım 2026"><p class="intro reveal">Mwix Music'i ("Mwix") yükleyerek veya kullanarak bu şartları kabul etmiş olursun. Kabul etmiyorsan lütfen uygulamayı kullanma.</p><section class="sec reveal"><div class="num">1</div><h2>Mülkiyet</h2><p>Mwix ve onu oluşturan her şey — "Mwix" adı, logo ve uygulama ikonu, görsel tasarım, arayüz, animasyonlar, metinler ve kaynak kodu — yalnızca MNSR'a aittir. Tüm hakları saklıdır.</p></section>
-<section class="sec reveal"><div class="num">2</div><h2>Lisans</h2><p>MNSR sana Mwix'i kendi cihazlarında kullanman için ücretsiz, kişisel, ticari olmayan ve devredilemez bir kullanım izni verir. Bu izin, uygulama veya herhangi bir parçası üzerinde sana mülkiyet hakkı vermez.</p></section>
-<section class="sec reveal"><div class="num">3</div><h2>Yasak olanlar</h2><p>Mwix'i, tasarımını veya arayüzünü kopyalamak, klonlamak ya da taklit etmek; Mwix adını, logosunu veya ikonunu (ya da karıştırılabilecek benzerlerini) MNSR'ın yazılı izni olmadan kullanmak; tersine mühendislik yapmak, kaynak koda dönüştürmek, değiştirmek veya yeniden dağıtmak; kopyalarını satmak, kiralamak veya yayınlamak; yasa dışı amaçlarla kullanmak yasaktır.</p></section>
-<section class="sec reveal"><div class="num">4</div><h2>İçeriklerin</h2><p>Mwix yalnızca cihazında zaten bulunan ses dosyalarını çalar. Eklediğin içerikleri (müzik, söz, fotoğraf, kapak) kullanma, paylaşma veya değiştirme hakkına sahip olmaktan sen sorumlusun. MNSR içeriklerinin sahibi değildir ve onları hiçbir yere yüklemez.</p></section>
-<section class="sec reveal"><div class="num">5</div><h2>Garanti verilmez</h2><p>Mwix "olduğu gibi" sunulur. Hatasız olacağını veya her cihaz ve ses formatıyla çalışacağını garanti etmeyiz. Yasaların izin verdiği ölçüde MNSR, uygulamanın kullanımından doğan veri kaybı veya diğer zararlardan sorumlu değildir.</p></section>
-<section class="sec reveal"><div class="num">6</div><h2>Değişiklikler</h2><p>Mwix'i ve bu şartları güncelleyebiliriz. Değişiklikten sonra kullanmaya devam etmen güncel şartları kabul ettiğin anlamına gelir.</p></section>
-<section class="sec reveal"><div class="num">7</div><h2>İletişim</h2><p>MNSR<br><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></p></section>
-<div class="otherlink" style="display:none"><a href="privacy.html#tr">Gizlilik Politikası</a></div></div><div class="doc" data-l="az" data-t="İstifadə Şərtləri" data-u="Son yenilənmə: Noyabr 2026"><p class="intro reveal">Mwix Music-i ("Mwix") quraşdırmaqla və ya istifadə etməklə bu şərtləri qəbul etmiş olursan. Razı deyilsənsə, zəhmət olmasa tətbiqdən istifadə etmə.</p><section class="sec reveal"><div class="num">1</div><h2>Mülkiyyət</h2><p>Mwix və onu təşkil edən hər şey — "Mwix" adı, loqo və tətbiq ikonu, vizual dizayn, interfeys, animasiyalar, mətnlər və mənbə kodu — yalnız MNSR-ə məxsusdur. Bütün hüquqlar qorunur.</p></section>
-<section class="sec reveal"><div class="num">2</div><h2>Lisenziya</h2><p>MNSR sənə Mwix-dən öz cihazlarında istifadə etmək üçün pulsuz, şəxsi, qeyri-kommersiya və başqasına ötürülə bilməyən istifadə icazəsi verir. Bu icazə sənə tətbiq və ya onun hər hansı hissəsi üzərində mülkiyyət hüququ vermir.</p></section>
-<section class="sec reveal"><div class="num">3</div><h2>Qadağan olunanlar</h2><p>Mwix-i, onun dizaynını və ya interfeysini kopyalamaq, klonlamaq və ya təqlid etmək; Mwix adından, loqosundan və ya ikonundan (yaxud onlarla qarışdırıla biləcək bənzərlərindən) MNSR-in yazılı icazəsi olmadan istifadə etmək; tərs mühəndislik etmək, dekompilyasiya etmək, dəyişdirmək və ya yenidən yaymaq; nüsxələrini satmaq, icarəyə vermək və ya dərc etmək; qanunsuz məqsədlər üçün istifadə etmək qadağandır.</p></section>
-<section class="sec reveal"><div class="num">4</div><h2>Sənin məzmunun</h2><p>Mwix yalnız cihazında artıq olan səs fayllarını oxudur. Əlavə etdiyin məzmundan (musiqi, söz, foto, qapaq) istifadə etmək, paylaşmaq və ya dəyişmək hüququna malik olmağa sən cavabdehsən. MNSR sənin məzmununun sahibi deyil və onu heç yerə yükləmir.</p></section>
-<section class="sec reveal"><div class="num">5</div><h2>Zəmanət verilmir</h2><p>Mwix "olduğu kimi" təqdim olunur. Onun xətasız olacağına və ya hər cihaz və səs formatı ilə işləyəcəyinə zəmanət vermirik. Qanunun icazə verdiyi həddə MNSR tətbiqin istifadəsindən yaranan məlumat itkisinə və ya digər zərərlərə görə məsuliyyət daşımır.</p></section>
-<section class="sec reveal"><div class="num">6</div><h2>Dəyişikliklər</h2><p>Mwix-i və bu şərtləri yeniləyə bilərik. Dəyişiklikdən sonra istifadəni davam etdirməyin yenilənmiş şərtləri qəbul etdiyin deməkdir.</p></section>
-<section class="sec reveal"><div class="num">7</div><h2>Əlaqə</h2><p>MNSR<br><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></p></section>
-<div class="otherlink" style="display:none"><a href="privacy.html#az">Məxfilik Siyasəti</a></div></div><div class="doc" data-l="ru" data-t="Условия использования" data-u="Последнее обновление: ноябрь 2026"><p class="intro reveal">Устанавливая или используя Mwix Music («Mwix»), вы принимаете эти условия. Если вы не согласны, пожалуйста, не используйте приложение.</p><section class="sec reveal"><div class="num">1</div><h2>Права собственности</h2><p>Mwix и всё, из чего он состоит, — название «Mwix», логотип и значок, визуальный дизайн, интерфейс, анимации, тексты и исходный код — являются исключительной собственностью MNSR. Все права защищены.</p></section>
-<section class="sec reveal"><div class="num">2</div><h2>Лицензия</h2><p>MNSR предоставляет вам бесплатную, личную, некоммерческую и непередаваемую лицензию на использование Mwix на ваших устройствах. Эта лицензия не даёт вам права собственности на приложение или его части.</p></section>
-<section class="sec reveal"><div class="num">3</div><h2>Что запрещено</h2><p>Запрещено копировать, клонировать или имитировать Mwix, его дизайн или интерфейс; использовать название, логотип или значок Mwix (или схожие с ними до степени смешения) без письменного разрешения MNSR; проводить обратную разработку, декомпилировать, изменять или распространять приложение; продавать, сдавать в аренду или публиковать его копии; использовать его в незаконных целях.</p></section>
-<section class="sec reveal"><div class="num">4</div><h2>Ваш контент</h2><p>Mwix воспроизводит только аудиофайлы, которые уже есть на вашем устройстве. Вы отвечаете за наличие прав на использование, распространение или изменение добавляемого контента (музыка, тексты, фото, обложки). MNSR не владеет вашим контентом и никуда его не загружает.</p></section>
-<section class="sec reveal"><div class="num">5</div><h2>Отсутствие гарантий</h2><p>Mwix предоставляется «как есть». Мы не гарантируем, что он будет работать без ошибок или со всеми устройствами и аудиоформатами. В пределах, допустимых законом, MNSR не несёт ответственности за потерю данных или иной ущерб, связанный с использованием приложения.</p></section>
-<section class="sec reveal"><div class="num">6</div><h2>Изменения</h2><p>Мы можем обновлять Mwix и эти условия. Продолжая пользоваться приложением после изменений, вы принимаете обновлённые условия.</p></section>
-<section class="sec reveal"><div class="num">7</div><h2>Контакты</h2><p>MNSR<br><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></p></section>
-<div class="otherlink" style="display:none"><a href="privacy.html#ru">Политика конфиденциальности</a></div></div>
-</main>
-<footer class="reveal in">
-<div class="line"></div>
-<div class="mnsr">MNSR</div>
-<div class="links"><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></div>
-<div class="links" id="other"><a href="privacy.html">Privacy Policy</a></div>
-<div style="margin-top:14px">© 2026 MNSR</div>
-</footer>
-</div>
-<script>
-(function(){
-  document.documentElement.classList.remove('nojs');
-  var btns=[].slice.call(document.querySelectorAll('.langs button')),pill=document.querySelector('.pill');
-  function place(b){pill.style.left=b.offsetLeft+'px';pill.style.width=b.offsetWidth+'px'}
-  function set(l,push){
-    btns.forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});
-    [].forEach.call(document.querySelectorAll('.doc'),function(d){d.classList.toggle('on',d.dataset.l===l)});
-    document.documentElement.lang=l; var t=document.querySelector('.doc.on'); if(t){document.querySelector('h1').textContent=t.dataset.t;document.querySelector('.upd').textContent=t.dataset.u;document.title='Mwix Music · '+t.dataset.t}
-    var b=btns.filter(function(x){return x.dataset.l===l})[0]; if(b) place(b);
-    observe(); if(push) history.replaceState(null,'','#'+l);
-  }
-  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
-  function observe(){[].forEach.call(document.querySelectorAll('.doc.on .reveal'),function(el,i){el.style.transitionDelay=Math.min(i*60,360)+'ms';if(io){el.classList.remove('in');io.observe(el)}else el.classList.add('in')})}
-  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l,true)})});
-  var h=(location.hash||'').slice(1),nav=(navigator.language||'en').slice(0,2).toLowerCase(),ok=['en','tr','az','ru'];
-  set(ok.indexOf(h)>=0?h:(ok.indexOf(nav)>=0?nav:'en'),false);
-  window.addEventListener('resize',function(){var b=document.querySelector('.langs .on');if(b)place(b)});
-})();
 
-(function(){var o=document.getElementById('other');function u(){var d=document.querySelector('.doc.on .otherlink');if(d)o.innerHTML=d.innerHTML}u();[].forEach.call(document.querySelectorAll('.langs button'),function(b){b.addEventListener('click',u)})})();
+<div class="dochero"><canvas id="wave" aria-hidden="true" style="height:200px"></canvas><div class="wrap">
+ <span class="chip rv"><i></i>Terms of Use</span>
+ <h1 class="rv d1"><span class="grad">Terms of Use</span></h1>
+ <p class="upd rv d2">Mwix Music · MNSR · Last updated: December 2026</p>
+ <nav class="toc rv d3" aria-label="Contents"><a href="#s1">1. Ownership</a><a href="#s2">2. License</a><a href="#s3">3. What is not allowed</a><a href="#s4">4. Official source</a><a href="#s5">5. Your content</a><a href="#s6">6. External links</a><a href="#s7">7. No warranty</a><a href="#s8">8. Changes</a><a href="#s9">9. Contact</a></nav>
+</div></div>
+<div class="wrap doc">
+ <p class="intro rv">By installing or using Mwix Music ("Mwix") you agree to these terms. If you do not agree, please do not use the app.</p>
+ <section class="sec rv" id="s1"><div class="n">1</div><h2>Ownership</h2><p>Mwix and everything that makes it up — the name "Mwix", the logo and app icon, the visual design, the interface, animations, texts and the source code — are the exclusive property of MNSR. All rights are reserved.</p></section><section class="sec rv" id="s2"><div class="n">2</div><h2>License</h2><p>MNSR gives you a free, personal, non-commercial and non-transferable license to use Mwix on your own devices. This license does not give you ownership of the app or of any part of it.</p></section><section class="sec rv" id="s3"><div class="n">3</div><h2>What is not allowed</h2><p>You may not copy, clone or imitate Mwix, its design or its interface; use the Mwix name, logo or icon (or anything confusingly similar) without written permission from MNSR; reverse engineer, decompile, modify or redistribute the app; sell, rent or publish copies of it; or use it for anything unlawful.</p></section><section class="sec rv hl" id="s4"><div class="n">4</div><h2>Official source</h2><p>The original Mwix is distributed only by MNSR through Google Play. Copies, modified versions or "APK" files from other websites or stores are not authorized by MNSR, are not supported, and may be unsafe. Get Mwix only from its official Google Play page.</p></section><section class="sec rv" id="s5"><div class="n">5</div><h2>Your content</h2><p>Mwix only plays audio files that are already on your device. You are responsible for having the right to use, share or change the content you add (music, lyrics, photos, covers). MNSR does not own your content and does not upload it.</p></section><section class="sec rv" id="s6"><div class="n">6</div><h2>External links</h2><p>Mwix may link to websites and apps run by others, such as social media platforms. MNSR does not control them and is not responsible for their content or practices; your use of them is governed by their own terms.</p></section><section class="sec rv" id="s7"><div class="n">7</div><h2>No warranty</h2><p>Mwix is provided "as is". We do not guarantee that it will be error-free or work with every device or audio format. To the extent permitted by law, MNSR is not liable for data loss or other damage arising from the use of the app.</p></section><section class="sec rv" id="s8"><div class="n">8</div><h2>Changes</h2><p>We may update Mwix and these terms. If you keep using the app after a change, you accept the updated terms.</p></section><section class="sec rv" id="s9"><div class="n">9</div><h2>Contact</h2><p>MNSR<br><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></p></section>
+</div>
+</main>
+<footer><div class="wrap">
+<div><div class="brand"><img src="img/mwix-icon.png" alt="" width="34" height="34"><span>Mwix Music<small>MNSR</small></span></div>
+<p style="margin-top:12px">© 2026 MNSR. All rights reserved.</p></div>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></nav>
+<div><a href="https://www.instagram.com/mnsruniverse" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@mnsruniverse" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@mnsruniverse" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/mnsruniverse" target="_blank" rel="noopener">X</a></div>
+<div class="mnsr">M N S R</div>
+</div></footer>
+<button class="top-btn" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M6 14l6-6 6 6"/></svg></button>
+<script>
+document.documentElement.classList.remove('nojs');
+// görünme
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// kart ışığı
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();
+c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+// menü
+const nav=document.querySelector('.nav'),bg=document.querySelector('.burger');
+if(bg)bg.addEventListener('click',()=>nav.classList.toggle('open'));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+// yukarı çık
+const tb=document.querySelector('.top-btn');
+addEventListener('scroll',()=>{if(tb)tb.classList.toggle('show',scrollY>700)},{passive:true});
+if(tb)tb.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+// ses dalgası
+const cv=document.getElementById('wave');
+if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const x=cv.getContext('2d');let w,h,dpr,t=0,run=true;
+  const fit=()=>{dpr=Math.min(devicePixelRatio||1,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0)};
+  fit();addEventListener('resize',fit);
+  new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)requestAnimationFrame(draw)}).observe(cv);
+  const lines=[{a:34,f:1.6,s:.9,c:'232,67,106',o:.55,wd:2.2},{a:26,f:2.3,s:-1.2,c:'177,60,255',o:.38,wd:1.6},
+               {a:44,f:1.1,s:.6,c:'255,138,165',o:.30,wd:1.4},{a:18,f:3.1,s:1.6,c:'255,255,255',o:.16,wd:1}];
+  function draw(){if(!run)return;t+=0.012;x.clearRect(0,0,w,h);
+    for(const L of lines){x.beginPath();
+      for(let i=0;i<=w;i+=6){const p=i/w;const env=Math.sin(Math.PI*p);
+        const y=h*.55+env*(Math.sin(p*Math.PI*2*L.f+t*L.s*3)*L.a+Math.sin(p*13+t*2.1)*L.a*.25);
+        i?x.lineTo(i,y):x.moveTo(i,y)}
+      const g=x.createLinearGradient(0,0,w,0);g.addColorStop(0,`rgba(${L.c},0)`);g.addColorStop(.5,`rgba(${L.c},${L.o})`);g.addColorStop(1,`rgba(${L.c},0)`);
+      x.strokeStyle=g;x.lineWidth=L.wd;x.stroke()}
+    requestAnimationFrame(draw)}
+  requestAnimationFrame(draw)}
 </script>
 </body>
 </html>
