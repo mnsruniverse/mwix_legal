@@ -1,278 +1,70 @@
 <!DOCTYPE html>
-<html lang="en" class="nojs">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-dV9hGOu1C3deAnkKoCQ7tCixGyBtYFNYzdtM/cSbY1c='; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Mwix Music — Privacy Policy</title>
 <meta name="description" content="Mwix Music Privacy Policy — MNSR">
-<meta name="theme-color" content="#07070b">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131218" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Mwix Music — Privacy Policy">
 <meta property="og:description" content="Mwix Music Privacy Policy — MNSR">
-<meta property="og:image" content="img/mwix-icon.png">
 <link rel="icon" type="image/png" href="img/mwix-icon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<style>
-:root{--bg:#07070b;--bg2:#0e0d14;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);
---txt:#f3f0f6;--mut:rgba(243,240,246,.64);--acc:#e8436a;--acc2:#ae1c40;--acc3:#ff8aa5;--vio:#7b4dff}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Inter",Helvetica,Arial,sans-serif;
-line-height:1.6;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;height:auto;display:block}
-::selection{background:var(--acc);color:#fff}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-
-/* fon */
-.sky{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
-.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;will-change:transform}
-.b1{width:620px;height:620px;left:-160px;top:-160px;background:radial-gradient(circle,#ae1c40,transparent 65%);animation:drift1 22s ease-in-out infinite}
-.b2{width:560px;height:560px;right:-180px;top:12%;background:radial-gradient(circle,#5b2bd6,transparent 65%);opacity:.38;animation:drift2 26s ease-in-out infinite}
-.b3{width:700px;height:700px;left:30%;bottom:-360px;background:radial-gradient(circle,#e8436a,transparent 62%);opacity:.32;animation:drift3 30s ease-in-out infinite}
-@keyframes drift1{50%{transform:translate(140px,90px) scale(1.12)}}
-@keyframes drift2{50%{transform:translate(-120px,140px) scale(.9)}}
-@keyframes drift3{50%{transform:translate(-160px,-80px) scale(1.1)}}
-.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.06;mix-blend-mode:overlay;
-background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
-
-/* üst menü */
-.nav{position:fixed;top:14px;left:0;right:0;z-index:50}
-.nav .in{display:flex;align-items:center;gap:18px;padding:10px 12px 10px 14px;border-radius:20px;
-background:rgba(14,13,20,.62);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);
-transition:background .3s}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}
-.brand img{width:34px;height:34px;border-radius:10px}
-.brand small{display:block;font-weight:600;font-size:11px;letter-spacing:3px;color:var(--mut)}
-.links{display:flex;gap:4px;margin-left:auto}
-.links a{padding:8px 13px;border-radius:12px;font-size:14.5px;color:var(--mut);transition:.2s}
-.links a:hover,.links a.on{color:var(--txt);background:rgba(255,255,255,.06)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:16px;font-weight:700;font-size:15px;
-transition:transform .2s,box-shadow .3s,background .3s;white-space:nowrap}
-.btn:active{transform:scale(.97)}
-.btn.p{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;box-shadow:0 10px 30px rgba(232,67,106,.35)}
-.btn.p:hover{box-shadow:0 14px 40px rgba(232,67,106,.55);transform:translateY(-2px)}
-.btn.g{background:rgba(255,255,255,.06);border:1px solid var(--line)}
-.btn.g:hover{background:rgba(255,255,255,.1)}
-.btn svg{width:18px;height:18px}
-.nav .btn{padding:10px 16px;font-size:14px}
-.burger{display:none;margin-left:auto;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--txt)}
-@media(max-width:860px){.links,.nav .btn{display:none}.burger{display:grid;place-items:center}
-.nav.open .links{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;padding:10px;border-radius:18px;
-background:rgba(14,13,20,.96);border:1px solid var(--line)}
-.nav.open .links a{padding:13px 14px}}
-
-/* hero */
-.hero{min-height:100svh;display:grid;align-items:center;padding:120px 0 60px;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
-.chip{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600;
-letter-spacing:2px;text-transform:uppercase;background:rgba(255,255,255,.05);border:1px solid var(--line);color:#f6d6df}
-.chip i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 14px var(--acc);animation:pulse 1.8s infinite}
-@keyframes pulse{50%{opacity:.35}}
-h1{font-size:clamp(46px,7vw,92px);line-height:.98;letter-spacing:-2.5px;font-weight:850;margin:22px 0 22px}
-.grad{background:linear-gradient(100deg,#ff9bb3,#e8436a 40%,#b13cff 75%,#ff9bb3);background-size:200% auto;
--webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
-@keyframes shine{to{background-position:200% center}}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:520px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:26px;color:var(--mut);font-size:14px}
-.meta b{color:var(--txt)}
-.stage{position:relative;height:620px;width:100%}
-.ph{position:absolute;width:250px;filter:drop-shadow(0 40px 50px rgba(0,0,0,.6));will-change:transform}
-.ph.c{left:50%;top:40px;width:270px;transform:translateX(-50%);z-index:3;animation:float 7s ease-in-out infinite}
-.ph.l{left:2%;top:120px;z-index:2;animation:floatL 8s ease-in-out infinite}
-.ph.r{right:2%;top:120px;z-index:2;animation:floatR 8.5s ease-in-out infinite}
-@keyframes float{50%{transform:translate(-50%,-16px)}}
-@keyframes floatL{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(-7deg) translateY(-12px)}}
-@keyframes floatR{0%,100%{transform:rotate(9deg)}50%{transform:rotate(7deg) translateY(-12px)}}
-.halo{position:absolute;left:50%;top:48%;width:min(520px,100vw);height:min(520px,100vw);transform:translate(-50%,-50%);border-radius:50%;
-background:radial-gradient(circle,rgba(232,67,106,.38),transparent 62%);filter:blur(20px);animation:breathe 5s ease-in-out infinite}
-@keyframes breathe{50%{transform:translate(-50%,-50%) scale(1.12);opacity:.75}}
-#wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:220px;z-index:-1;opacity:.9}
-@media(max-width:960px){.hero .wrap{grid-template-columns:1fr;text-align:center}.lead{margin-inline:auto}.cta,.meta{justify-content:center}
-.stage{height:520px;max-width:520px;margin:0 auto}.ph{width:200px}.ph.c{width:220px}}
-@media(max-width:520px){.stage{height:430px}.ph{width:150px}.ph.c{width:180px}.ph.l{left:-4%}.ph.r{right:-4%}}
-
-/* kayan şerit */
-.marquee{border-block:1px solid var(--line);background:rgba(255,255,255,.02);overflow:hidden;padding:18px 0}
-.track{display:flex;gap:46px;width:max-content;animation:slide 38s linear infinite;font-weight:700;font-size:18px;color:rgba(243,240,246,.8)}
-.track span{display:inline-flex;align-items:center;gap:46px}
-.track span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc)}
-@keyframes slide{to{transform:translateX(-50%)}}
-
-/* bölümler */
-section{padding:110px 0;position:relative}
-.kick{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--acc3);font-weight:700}
-h2{font-size:clamp(34px,4.6vw,58px);line-height:1.04;letter-spacing:-1.5px;font-weight:820;margin:14px 0 16px}
-.sub{color:var(--mut);font-size:18px;max-width:620px}
-.head{margin-bottom:54px}
-.center{text-align:center}.center .sub{margin-inline:auto}
-
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.grid{grid-template-columns:1fr}}
-.card{position:relative;padding:28px;border-radius:26px;background:var(--card);border:1px solid var(--line);overflow:hidden;
-transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s}
-.card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;opacity:0;transition:opacity .3s;
-background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(232,67,106,.55),transparent 45%);
--webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
-.card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;
-background:radial-gradient(500px circle at var(--mx,50%) var(--my,50%),rgba(232,67,106,.10),transparent 40%)}
-.card:hover{transform:translateY(-6px);background:rgba(255,255,255,.06)}
-.card:hover::before,.card:hover::after{opacity:1}
-.ico{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;margin-bottom:20px;
-background:linear-gradient(140deg,rgba(232,67,106,.22),rgba(123,77,255,.14));border:1px solid rgba(255,255,255,.1)}
-.ico svg{width:26px;height:26px;stroke:#ffb3c4;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-size:20px;margin-bottom:8px;letter-spacing:-.2px}
-.card p{color:var(--mut);font-size:15.5px}
-
-/* ekran galerisi */
-.shots{display:flex;gap:26px;justify-content:center;align-items:flex-end;flex-wrap:wrap}
-.shot{width:230px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.shot:nth-child(odd){transform:translateY(26px)}
-.shot:hover{transform:translateY(-8px) scale(1.03)}
-.shot img{filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
-.shot p{text-align:center;margin-top:14px;color:var(--mut);font-size:14.5px;font-weight:600}
-@media(max-width:600px){.shot{width:42%}.shot:nth-child(odd){transform:none}}
-
-/* gizlilik bandı */
-.band{border-radius:34px;padding:64px 48px;position:relative;overflow:hidden;
-background:linear-gradient(135deg,rgba(174,28,64,.30),rgba(91,43,214,.20));border:1px solid rgba(255,255,255,.12)}
-.band::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
-background:radial-gradient(circle,rgba(255,255,255,.12),transparent 65%)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
-.stat{padding:22px;border-radius:22px;background:rgba(7,7,11,.35);border:1px solid var(--line)}
-.stat b{display:block;font-size:44px;line-height:1;font-weight:850;letter-spacing:-1px}
-.stat span{color:var(--mut);font-size:14.5px}
-@media(max-width:800px){.band{padding:44px 24px}.stats{grid-template-columns:repeat(2,1fr)}}
-
-/* resmi kaynak */
-.official{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:start;padding:44px;border-radius:30px;
-background:var(--card);border:1px solid rgba(232,67,106,.35);box-shadow:0 0 0 6px rgba(232,67,106,.05),0 30px 80px rgba(0,0,0,.3)}
-.shield{width:92px;height:92px;border-radius:28px;display:grid;place-items:center;
-background:linear-gradient(140deg,var(--acc),var(--acc2));box-shadow:0 16px 40px rgba(232,67,106,.45);animation:bob 4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
-.shield svg{width:46px;height:46px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.official h2{font-size:clamp(28px,3.4vw,42px)}
-.checks{list-style:none;margin:20px 0 26px;display:grid;gap:12px}
-.checks li{display:flex;gap:12px;color:var(--mut)}
-.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:7px;
-background:rgba(232,67,106,.18) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff8aa5' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 12.5l4 4 8-9'/></svg>") center/14px no-repeat}
-.idbox{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
-.idbox code{font-family:ui-monospace,Consolas,monospace;font-size:13.5px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
-@media(max-width:700px){.official{grid-template-columns:1fr;padding:30px 22px}}
-
-/* sosyal */
-.socials{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
-.soc{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:18px;font-weight:700;
-background:var(--card);border:1px solid var(--line);transition:.25s}
-.soc:hover{transform:translateY(-3px);border-color:rgba(232,67,106,.6);box-shadow:0 12px 30px rgba(232,67,106,.2)}
-.soc em{font-style:normal;color:var(--mut);font-weight:600}
-.handle{font-size:clamp(30px,5vw,64px);font-weight:850;letter-spacing:-1.5px;margin-top:8px}
-
-/* alt bilgi */
-footer{border-top:1px solid var(--line);padding:46px 0 60px;margin-top:40px;color:var(--mut);font-size:14.5px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
-footer nav{display:flex;flex-wrap:wrap;gap:18px}
-footer a:hover{color:var(--txt)}
-.mnsr{letter-spacing:9px;font-weight:700;color:var(--txt)}
-
-/* belge sayfaları */
-.dochero{padding:150px 0 40px;position:relative}
-.dochero h1{font-size:clamp(40px,6vw,74px);margin:18px 0 12px}
-.upd{color:var(--mut)}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
-.toc a{font-size:13.5px;padding:8px 13px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--mut);transition:.2s}
-.toc a:hover{color:var(--txt);border-color:rgba(232,67,106,.5)}
-.doc{display:grid;gap:16px;padding-bottom:40px}
-.intro{font-size:19px;color:rgba(243,240,246,.86);max-width:780px;margin-bottom:12px}
-.sec{position:relative;padding:30px 30px 30px 96px;border-radius:24px;background:var(--card);border:1px solid var(--line);scroll-margin-top:110px;
-transition:border-color .3s,background .3s}
-.sec:hover{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.055)}
-.sec .n{position:absolute;left:28px;top:28px;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:800;
-background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 8px 22px rgba(232,67,106,.35)}
-.sec h2{font-size:22px;letter-spacing:-.3px;margin:6px 0 10px;line-height:1.25}
-.sec p{color:var(--mut);font-size:16.5px}
-.sec p+p{margin-top:8px}
-.sec a{color:var(--acc3);text-decoration:underline;text-underline-offset:3px}
-.sec.hl{border-color:rgba(232,67,106,.45);background:linear-gradient(135deg,rgba(232,67,106,.10),rgba(255,255,255,.03))}
-@media(max-width:600px){.sec{padding:84px 22px 24px}.sec .n{left:22px;top:22px}}
-
-/* görünme animasyonu */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
-.top-btn{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:16px;border:1px solid var(--line);
-background:rgba(14,13,20,.75);backdrop-filter:blur(12px);color:var(--txt);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:40}
-.top-btn.show{opacity:1;pointer-events:auto}
-.top-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-.nojs .rv{opacity:1;transform:none}
-</style>
+<style>:root{color-scheme:light dark;--bg:#ffffff;--fg:#16141c;--mut:#5f5a6b;--line:#e8e5ee;--card:#f7f5fa;--acc:#ae1c40;--acc-fg:#ffffff}
+@media (prefers-color-scheme:dark){:root{--bg:#131218;--fg:#f2f0f7;--mut:#a7a2b3;--line:#2a2733;--card:#1b1a22;--acc:#e8436a;--acc-fg:#ffffff}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.w{max-width:720px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);font-weight:800;font-size:17px}
+.brand:hover{text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+header nav{display:flex;gap:18px;font-size:15px}
+header nav a{color:var(--mut)}
+header nav a[aria-current]{color:var(--fg);font-weight:700}
+main{padding:44px 0 56px}
+h1{font-size:34px;line-height:1.2;letter-spacing:-.02em;margin-bottom:8px}
+h2{font-size:20px;line-height:1.35;margin:36px 0 8px;scroll-margin-top:16px}
+p{margin:0 0 14px}
+.mut{color:var(--mut)}
+.hero{text-align:center}
+.hero .icon{width:84px;height:84px;border-radius:20px;margin:0 auto 18px;display:block;box-shadow:0 0 0 1px var(--line),0 6px 18px rgba(0,0,0,.08)}
+.hero p.lead{font-size:19px;color:var(--mut);max-width:520px;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--acc);color:var(--acc-fg);font-weight:700;padding:14px 26px;border-radius:999px}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.shot{display:block;width:240px;max-width:70%;height:auto;margin:40px auto 0}
+ul.feat{list-style:none;margin:40px 0 0;border-top:1px solid var(--line)}
+ul.feat li{padding:16px 0;border-bottom:1px solid var(--line)}
+ul.feat b{display:block}
+ul.feat span{color:var(--mut);font-size:15.5px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:26px 0 8px}
+.toc ol{margin:6px 0 0 20px;font-size:15.5px}
+.toc li{margin:3px 0}
+.gap{margin-top:22px}.gap2{margin-top:36px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14.5px;color:var(--mut)}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px}
+footer a{color:var(--mut)}
+@media (max-width:480px){body{font-size:16px}h1{font-size:28px}header nav{gap:14px;font-size:14px}.brand span{display:none}}</style>
 </head>
 <body>
-<div class="sky" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
-<div class="grain" aria-hidden="true"></div>
-<header class="nav"><div class="wrap in">
-<a class="brand" href="index.html" aria-label="Mwix Music home"><img src="img/mwix-icon.png" alt="" width="34" height="34"><span>Mwix Music<small>MNSR</small></span></a>
-<nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#official">Official app</a><a href="privacy.html" class="on">Privacy</a><a href="terms.html">Terms</a></nav>
-<a class="btn p" href="https://play.google.com/store/apps/details?id=com.mnsrmwix.mwix" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Google Play</a>
-<button class="burger" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-</div></header>
-<main>
+<header><div class="w"><a class="brand" href="index.html"><img src="img/mwix-icon.png" alt="" width="30" height="30"><span>Mwix Music</span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+<main><div class="w">
+<h1>Privacy Policy</h1>
+<p class="mut">Mwix Music · MNSR · Last updated: December 2026</p>
+<p>Mwix Music ("Mwix") is an offline music player made by MNSR. On this page we explain, in plain words, how Mwix handles your information. In short: your music and your data stay on your phone.</p>
+<nav class="toc" aria-label="Contents"><b>Contents</b><ol><li><a href="#s1">Summary</a></li><li><a href="#s2">Information on your device</a></li><li><a href="#s3">Sound Studio and equalizer</a></li><li><a href="#s4">Permissions</a></li><li><a href="#s5">Home screen widgets</a></li><li><a href="#s6">Sharing</a></li><li><a href="#s7">Links to other websites</a></li><li><a href="#s8">Google Play rating and updates</a></li><li><a href="#s9">Open-source components</a></li><li><a href="#s10">Contacting us</a></li><li><a href="#s11">Children</a></li><li><a href="#s12">Changes</a></li><li><a href="#s13">Contact</a></li></ol></nav>
+<div class="doc"><h2 id="s1">1. Summary</h2><p>Mwix does not collect, sell or share any personal data. It has no accounts, no ads, no analytics and no trackers, and it works without the internet.</p><h2 id="s2">2. Information on your device</h2><p>Mwix reads the audio files on your phone only to show and play them. Your favorites, playlists, play history, lyrics, covers, photos and settings are saved only inside the app on your device. They are never uploaded anywhere and are deleted when you uninstall Mwix or clear its data.</p><p>If "Hide voice messages" is on, Mwix only looks at file names and folders on your phone to recognize voice message recordings. Your files are not deleted or opened.</p><p>Error log: if Mwix doesn't work properly on your phone, it keeps its last 30 technical error notes only on your phone, so we can understand where it got stuck. These notes contain no personal information, song names or file names, and are never sent anywhere automatically. When you write to us for support, you can add them yourself if you wish.</p><h2 id="s3">3. Sound Studio and equalizer</h2><p>Bass, vocals, reverb, 8D and surround are applied entirely on your phone with Android's own audio tools. Mwix does not use the microphone, records nothing and sends the music you listen to nowhere.</p><h2 id="s4">4. Permissions</h2><p>Music and audio: to find and play the songs on your device.</p><p>Background playback: to keep music playing and show the player controls in the notification and on the lock screen.</p><p>Audio settings: so the reverb in Sound Studio can work. This permission only allows sound effects; it cannot record anything.</p><p>Photos and files you choose yourself (covers, backgrounds, lyrics) are opened with the system picker and stay on your device.</p><h2 id="s5">5. Home screen widgets</h2><p>Widgets stay hidden from your phone's widget list until you turn them on in Mwix. If you add a widget, the title, artist and cover of the song that is playing appear with the playback buttons. This information is kept only on your phone and can be seen by anyone who can see your screen.</p><p>When you tap a widget while Mwix is closed, a short "Starting Mwix" notification may appear to start the music; it disappears once the music plays.</p><p>Some phones ask you to allow "background start" or to remove battery restrictions for this. Mwix does not change these settings itself and cannot read them; it only takes you to the right settings page on your phone. You can turn them off again at any time, and remove the widgets from Mwix or from your home screen.</p><h2 id="s6">6. Sharing</h2><p>Mwix shares something only when you tap Share yourself: the song file itself or a "Now playing" picture. It is passed to the app you choose through Android's share menu; Mwix does not upload anything itself. After that, the app you chose and its own policy apply.</p><h2 id="s7">7. Links to other websites</h2><p>Mwix contains links to this policy, our terms and our social media accounts. Social links first open a short redirect page on our website (mnsruniverse.github.io), which forwards you to our current account in your browser or in that app. Mwix itself sends no data. Those websites and apps have their own privacy policies.</p><h2 id="s8">8. Google Play rating and updates</h2><p>Mwix may occasionally show Google Play's own rating window, and a small banner when a new version is available. Both come from the Google Play Store app on your phone: Mwix itself does not connect to the internet, cannot see your rating or review and receives no personal data. Updates are downloaded and installed by Google Play. Google's privacy policy applies to these features.</p><h2 id="s9">9. Open-source components</h2><p>Mwix is built with open-source software components such as Flutter. They run on your phone, inside Mwix, and send no data. You can find the list and their licenses in About &gt; Open-source licenses.</p><h2 id="s10">10. Contacting us</h2><p>If you email us, we receive your email address, your message and anything you choose to include. When you use "Contact support", Mwix adds your app version, phone model and Android version to the email so we can help faster; you can delete this line before sending. We use this information only to reply to you and to fix problems, and we never share it.</p><h2 id="s11">11. Children</h2><p>Mwix does not collect personal information from anyone, including children.</p><h2 id="s12">12. Changes</h2><p>If this policy changes, the new version will be published in the app and on our website with a new date.</p><h2 id="s13">13. Contact</h2><p>MNSR</p><p><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></p></div>
+<p class="mut gap2">Questions? Write to <a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a>.</p>
 
-<div class="dochero"><canvas id="wave" aria-hidden="true" style="height:200px"></canvas><div class="wrap">
- <span class="chip rv"><i></i>Privacy Policy</span>
- <h1 class="rv d1"><span class="grad">Privacy Policy</span></h1>
- <p class="upd rv d2">Mwix Music · MNSR · Last updated: December 2026</p>
- <nav class="toc rv d3" aria-label="Contents"><a href="#s1">1. Summary</a><a href="#s2">2. Information on your device</a><a href="#s3">3. Permissions</a><a href="#s4">4. Sharing</a><a href="#s5">5. Home screen widget</a><a href="#s6">6. Links to other websites</a><a href="#s7">7. Google Play rating and updates</a><a href="#s8">8. Contacting us</a><a href="#s9">9. Children</a><a href="#s10">10. Changes</a><a href="#s11">11. Contact</a></nav>
-</div></div>
-<div class="wrap doc">
- <p class="intro rv">Mwix Music ("Mwix") is an offline music player made by MNSR. This policy explains how Mwix handles your information.</p>
- <section class="sec rv hl" id="s1"><div class="n">1</div><h2>Summary</h2><p>Mwix does not collect, sell or share any personal data. It has no accounts, no ads, no analytics and no trackers, and it works without the internet.</p></section><section class="sec rv" id="s2"><div class="n">2</div><h2>Information on your device</h2><p>Mwix reads the audio files on your phone only to show and play them. Your favorites, playlists, play history, lyrics, covers, photos and settings are saved only inside the app on your device. They are never uploaded anywhere and are deleted when you uninstall Mwix or clear its data.<br>Sound effects (Sound Studio and the equalizer) are processed on your device. To hide WhatsApp voice messages, Mwix only looks at file names and folders on your device.</p></section><section class="sec rv" id="s3"><div class="n">3</div><h2>Permissions</h2><p>Music and audio: to find and play the songs on your device.<br>Background playback: to keep music playing and show the player controls in the notification and on the lock screen.<br>Photos and files you choose yourself (covers, backgrounds, lyrics) are opened with the system picker and stay on your device.</p></section><section class="sec rv" id="s4"><div class="n">4</div><h2>Sharing</h2><p>Mwix shares something only when you tap Share yourself: the song file itself (for example through Bluetooth or a messaging app) or a "Now playing" picture. It is passed to the app you choose through the Android share menu; Mwix does not upload anything itself. After that, the app you chose and its own policy apply.</p></section><section class="sec rv" id="s5"><div class="n">5</div><h2>Home screen widget</h2><p>If you add a Mwix widget to your home screen, it shows the title, artist and cover of the song that is playing, together with playback buttons. This information stays on your device so the widget can display it, and anyone who can see your screen can see it. You can remove the widget at any time.</p></section><section class="sec rv" id="s6"><div class="n">6</div><h2>Links to other websites</h2><p>Mwix contains links to this policy, our terms and our social media accounts. Social links first open a short redirect page on our website (mnsruniverse.github.io), which forwards you to our current account in your browser or in that app. Mwix itself sends no data. Those websites and apps have their own privacy policies.</p></section><section class="sec rv" id="s7"><div class="n">7</div><h2>Google Play rating and updates</h2><p>Mwix may occasionally show Google Play's own rating window, and a small banner when a new version is available. Both come from the Google Play Store app on your phone: Mwix itself does not connect to the internet, cannot see your rating or review and receives no personal data. Updates are downloaded and installed by Google Play. Google's privacy policy applies to these features.</p></section><section class="sec rv" id="s8"><div class="n">8</div><h2>Contacting us</h2><p>If you email us, we receive your email address, your message and anything you choose to include. When you use "Contact support", Mwix adds your app version, phone model and Android version to the email so we can help faster; you can delete this line before sending. We use this information only to reply to you and to fix problems, and we never share it.</p></section><section class="sec rv" id="s9"><div class="n">9</div><h2>Children</h2><p>Mwix does not collect personal information from anyone, including children.</p></section><section class="sec rv" id="s10"><div class="n">10</div><h2>Changes</h2><p>If this policy changes, the new version will be published in the app and on our website with a new date.</p></section><section class="sec rv" id="s11"><div class="n">11</div><h2>Contact</h2><p>MNSR<br><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></p></section>
-</div>
-</main>
-<footer><div class="wrap">
-<div><div class="brand"><img src="img/mwix-icon.png" alt="" width="34" height="34"><span>Mwix Music<small>MNSR</small></span></div>
-<p style="margin-top:12px">© 2026 MNSR. All rights reserved.</p></div>
-<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></nav>
-<div><a href="https://www.instagram.com/mnsruniverse" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@mnsruniverse" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/@mnsruniverse" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/mnsruniverse" target="_blank" rel="noopener">X</a></div>
-<div class="mnsr">M N S R</div>
-</div></footer>
-<button class="top-btn" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M6 14l6-6 6 6"/></svg></button>
-<script>
-document.documentElement.classList.remove('nojs');
-// görünme
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-// kart ışığı
-document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();
-c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
-// menü
-const nav=document.querySelector('.nav'),bg=document.querySelector('.burger');
-if(bg)bg.addEventListener('click',()=>nav.classList.toggle('open'));
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-// yukarı çık
-const tb=document.querySelector('.top-btn');
-addEventListener('scroll',()=>{if(tb)tb.classList.toggle('show',scrollY>700)},{passive:true});
-if(tb)tb.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
-// ses dalgası
-const cv=document.getElementById('wave');
-if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const x=cv.getContext('2d');let w,h,dpr,t=0,run=true;
-  const fit=()=>{dpr=Math.min(devicePixelRatio||1,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0)};
-  fit();addEventListener('resize',fit);
-  new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)requestAnimationFrame(draw)}).observe(cv);
-  const lines=[{a:34,f:1.6,s:.9,c:'232,67,106',o:.55,wd:2.2},{a:26,f:2.3,s:-1.2,c:'177,60,255',o:.38,wd:1.6},
-               {a:44,f:1.1,s:.6,c:'255,138,165',o:.30,wd:1.4},{a:18,f:3.1,s:1.6,c:'255,255,255',o:.16,wd:1}];
-  function draw(){if(!run)return;t+=0.012;x.clearRect(0,0,w,h);
-    for(const L of lines){x.beginPath();
-      for(let i=0;i<=w;i+=6){const p=i/w;const env=Math.sin(Math.PI*p);
-        const y=h*.55+env*(Math.sin(p*Math.PI*2*L.f+t*L.s*3)*L.a+Math.sin(p*13+t*2.1)*L.a*.25);
-        i?x.lineTo(i,y):x.moveTo(i,y)}
-      const g=x.createLinearGradient(0,0,w,0);g.addColorStop(0,`rgba(${L.c},0)`);g.addColorStop(.5,`rgba(${L.c},${L.o})`);g.addColorStop(1,`rgba(${L.c},0)`);
-      x.strokeStyle=g;x.lineWidth=L.wd;x.stroke()}
-    requestAnimationFrame(draw)}
-  requestAnimationFrame(draw)}
-</script>
+</div></main>
+<footer><div class="w"><div class="row"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:mnsrsupport@gmail.com">mnsrsupport@gmail.com</a></div><div class="row"><a href="https://www.instagram.com/mnsruniverse" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@mnsruniverse" target="_blank" rel="noopener noreferrer">TikTok</a><a href="https://www.youtube.com/@mnsruniverse" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://x.com/mnsruniverse" target="_blank" rel="noopener noreferrer">X</a></div><div>© 2026 MNSR. All rights reserved.</div></div></footer>
 </body>
 </html>
